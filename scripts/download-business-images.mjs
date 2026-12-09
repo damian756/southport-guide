@@ -20,7 +20,7 @@
  */
 
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 import sharp from "sharp";
 import { existsSync, mkdirSync, writeFileSync, unlinkSync } from "fs";
 import { join, dirname } from "path";
@@ -48,7 +48,7 @@ const SLUG    = args.includes("--slug")  ? args[args.indexOf("--slug") + 1] : nu
 
 // ── DB ────────────────────────────────────────────────────────────────────────
 
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma  = new PrismaClient({ adapter });
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
