@@ -224,6 +224,7 @@ const SLOT_LIST: AdSlotDef[] = [
   post("autumn-walks-southport", "Autumn Walks in Southport"),
   post("southport-marine-lake-seafront-walk", "Marine Lake and Seafront Walk"),
   post("hesketh-park-southport", "Hesketh Park"),
+  post("botanic-gardens-southport", "Botanic Gardens"),
   post("beachcombing-ainsdale-winter", "Beachcombing at Ainsdale"),
   post("southport-fireworks-championship-explained", "Fireworks Championship"),
   post("southport-air-show-best-viewing-spots-2026", "Air Show Viewing Spots"),

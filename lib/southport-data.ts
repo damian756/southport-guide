@@ -1453,6 +1453,41 @@ export const BLOG_POSTS: BlogPost[] = [
       ticketUrl: "https://ticketquarter.co.uk/Online/article/Southport-Agricultural-Show",
     },
   },
+  {
+    // Sources (20 Dec 2026): theatkinson.co.uk what's on, event and exhibition pages; the Little
+    // Theatre's what's on pages and box office (littletheatresouthport.co.uk); parkrun.org.uk/southport
+    // and its course page; merseyrail.org Christmas service page and the Northern line timetable
+    // (Mondays to Saturdays from 18 May 2026, Sundays from 17 May 2026); gov.uk bank holidays.
+    // Full list in docs/posts-2026-12/SOURCES.md. Image: already in the repo (dashboard sign-in
+    // page); it illustrates the post and the caption says so.
+    slug: "southport-january-2027-events",
+    title: "Southport in January 2027: What's On",
+    excerpt:
+      "Two pantos, a Ray Cooney farce, Showaddywaddy and free Gilbert & George at The Atkinson. The January dates Southport's venues have published, with times, prices and trains.",
+    categorySlug: "events",
+    image: "/images/southport-town-hero.webp",
+    heroAlt: "A tree trunk wrapped in warm fairy lights, with a clock tower and spire behind green trees at dusk",
+    heroCaption: "Fairy lights and a clock tower at dusk, used to illustrate this post. It is not a photo of a January event.",
+    date: "20 Dec 2026",
+    eventEndDate: "2027-01-31",
+  },
+  {
+    // Sources (20 Dec 2026): sefton.gov.uk Botanic Gardens in Churchtown (last updated 2 July 2026)
+    // and Botanic Gardens aviary pages; MySefton news, 13 June 2025 (150th anniversary appeal);
+    // parksandgardens.org, which reproduces Historic England's Register entry 1000995;
+    // planning.data.gov.uk entity 11100888 (Grade II); botanicgardensca.org.uk Activities page.
+    // Full list in docs/posts-2026-12/SOURCES.md. Images: our own photos from the crocus post,
+    // taken at the Botanic Gardens on 2 March 2026.
+    slug: "botanic-gardens-southport",
+    title: "Botanic Gardens, Southport: A Guide to the Churchtown Park",
+    excerpt:
+      "A free, Grade II listed park in Churchtown, opened in 1875 and a public park since 1937, with a serpentine lake, a Victorian fernery and an aviary. Its history, what to look for and how to visit.",
+    categorySlug: "outdoors",
+    image: "/images/blog/churchtown-botanic-white-crocuses.jpg",
+    heroAlt: "White crocuses with orange stamens at the Botanic Gardens in Churchtown, with a purple crocus behind",
+    heroCaption: "Crocuses at the Botanic Gardens on 2 March 2026.",
+    date: "20 Dec 2026",
+  },
 ];
 
 // ── Blog helper functions ──────────────────────────────────────────────────
