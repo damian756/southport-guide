@@ -2886,7 +2886,7 @@ export const BLOG_CONTENT: Record<string, ContentBlock[]> = {
       "Wear: waterproofs, wellies and clothes you don't mind getting muddy. There are welly washes and sinks on site, and WWT suggests towels and spare clothes for the journey home.",
       "Where: Fish Lane, Burscough, L40 0TA. Parking is free.",
     ]},
-    { type: "p", text: "Whooper swans spend the winter here. The daily wild bird feed runs until 14 March, and WWT gives 3pm as the time to see the swans fed. If you come by bus, train or bike, WWT takes 15% off the walk-up price when you show proof of travel. Burscough Bridge and New Lane stations are both on the line from Southport to Manchester, with a walk or a ride at the other end." },
+    { type: "p", text: "Whooper swans spend the winter here. The daily wild bird feed runs until 14 March, and WWT gives 3pm as the time to see the swans fed. If you come by bus, train or bike, WWT takes 15% off the walk-up price when you show proof of travel. Two stations on the line from Southport to Manchester are close. Burscough Bridge is a 2.5-mile walk away. New Lane is nearer, at 1.2 miles, but WWT does not recommend it on foot because the lane has no\u00a0footpath." },
     { type: "h2", text: "Nick Cope at The Atkinson" },
     { type: "p", text: "Nick Cope, the songwriter from the CBeebies show Nick Cope's Popcast, brings his family concert I've Lost My Bobble Hat... Again! to The Atkinson's theatre on Friday 19 February. It starts at 2.30pm and lasts about an hour. Tickets are £16, plus a £1.50 booking fee for each one bought online or by phone, and the advisory age is 3 and over." },
     { type: "h2", text: "The free museum" },
@@ -2908,7 +2908,7 @@ export const BLOG_CONTENT: Record<string, ContentBlock[]> = {
     { type: "h2", text: "Free days outdoors" },
     { type: "ul", items: [
       "RSPB Marshside: look for big winter flocks of pink-footed geese and wigeon. Entry is free. The car park is £1.50 for up to two hours or £3 for longer, free for RSPB members and Blue Badge holders, and it is locked outside 8.30am to 4pm. Dogs must be on leads.",
-      "Botanic Gardens, Churchtown: a lake, a play area and an aviary, free and open every day",
+      "Botanic Gardens, Churchtown: a lake, flower beds and a play area, free and open every day",
       "Hesketh Park: a lake, gardens and an observatory",
       "Ainsdale Beach: open for walks all year, though you cannot park on the sand until April",
     ]},
@@ -2948,7 +2948,7 @@ export const BLOG_CONTENT: Record<string, ContentBlock[]> = {
     { type: "p", text: "From October to March there is no parking on the sand. Our [Southport parking directory](/parking) maps the car parks across the town and the coast." },
     { type: "h2", text: "Getting there by train" },
     { type: "p", text: "Ainsdale station is on Merseyrail's Northern line between Liverpool and Southport. Trains run every 15 minutes for most of the day from Monday to Saturday and every 30 minutes on Sundays, and the journey from Liverpool Central takes about 35 minutes. The station has step-free access." },
-    { type: "p", text: "From the station it is about 1.6km to the beach, straight along Shore Road. Allow 20 to 25 minutes on foot, or bring a bike, which travels free on Merseyrail." },
+    { type: "p", text: "From the station it is about 1.6km to the beach, straight along Shore Road. Allow 20 to 25 minutes on foot, or bring a bike, which travels free on Merseyrail. Non-folding e-bikes are banned from its trains and\u00a0stations." },
     { type: "h2", text: "Dogs on Ainsdale Beach" },
     { type: "p", text: "From 1 May to 30 September dogs are not allowed within 200 metres either side of the main beach entrance, down to the tide line. The zone is signposted in summer. Dogs are welcome on the rest of the beach, and everywhere from October to April." },
     { type: "ul", items: [
