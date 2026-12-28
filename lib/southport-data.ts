@@ -1487,6 +1487,7 @@ export const BLOG_POSTS: BlogPost[] = [
     heroAlt: "White crocuses with orange stamens at the Botanic Gardens in Churchtown, with a purple crocus behind",
     heroCaption: "Crocuses at the Botanic Gardens on 2 March 2026.",
     date: "20 Dec 2026",
+    dateModified: "2026-12-28",
   },
   {
     // Sources (28 Dec 2026): sefton.gov.uk term dates; wwt.org.uk Martin Mere (Mudfest 2027, tickets, opening
