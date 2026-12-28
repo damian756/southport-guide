@@ -1488,6 +1488,38 @@ export const BLOG_POSTS: BlogPost[] = [
     heroCaption: "Crocuses at the Botanic Gardens on 2 March 2026.",
     date: "20 Dec 2026",
   },
+  {
+    // Sources (28 Dec 2026): sefton.gov.uk term dates; wwt.org.uk Martin Mere (Mudfest 2027, tickets, opening
+    // times, directions); theatkinson.co.uk event and museum pages; littletheatresouthport.co.uk box office;
+    // splashworldsouthport.com; rspb.org.uk Marshside; adventurecoastsouthport.co.uk;
+    // southportmodelrailwayvillage.co.uk. Full list in docs/posts-2026-12-28/SOURCES.md.
+    // Image: our own photo of RSPB Marshside.
+    slug: "february-half-term-southport-2027",
+    title: "February Half Term in Southport 2027: What's On for Families",
+    excerpt:
+      "Half term is 15 to 19 February 2027. Mudfest at Martin Mere, Nick Cope at The Atkinson, weekday opening at Splash World, a free museum and what is closed, with times, prices and trains.",
+    categorySlug: "events",
+    image: "/images/marshside/rspb-marshside-nature.jpg",
+    heroAlt: "A walker and a small dog at the timber screens of the Halfway Viewpoint at RSPB Marshside, with the marsh beyond",
+    heroCaption: "The Halfway Viewpoint at RSPB Marshside, a free place to walk in half term.",
+    date: "28 Dec 2026",
+    eventEndDate: "2027-02-21",
+  },
+  {
+    // Sources (28 Dec 2026): sefton.gov.uk Ainsdale Beach page, beach-trip page, Ainsdale and Birkdale Sandhills
+    // reserve page; merseyrail.org Ainsdale station page and Northern line timetable; nationaltrust.org.uk Formby
+    // planning page (Ainsdale parking); walk measured on OpenStreetMap's route planner.
+    // Full list in docs/posts-2026-12-28/SOURCES.md. Images: our own photos of Ainsdale Beach.
+    slug: "ainsdale-beach",
+    title: "Ainsdale Beach: Parking, Trains, Dogs and Toilets",
+    excerpt:
+      "When you can park on Ainsdale Beach and what it costs, how to get there by train, the summer dog zone, toilets, swimming and the dunes, with what changes in winter.",
+    categorySlug: "outdoors",
+    image: "/images/blog/ainsdale/ainsdale-beach-info-board-wide.webp",
+    heroAlt: "The Ainsdale Beach information board on the sand, with a low tide sea and a deep blue sky behind it",
+    heroCaption: "The information board at the entrance to Ainsdale Beach.",
+    date: "28 Dec 2026",
+  },
 ];
 
 // ── Blog helper functions ──────────────────────────────────────────────────
